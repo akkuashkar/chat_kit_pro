@@ -1,6 +1,6 @@
 name: chat_kit_pro
 description: Premium Flutter chat UI kit — WhatsApp/Telegram style chat list and chat screen, dark/light themes, RTL support.
-version: 0.1.0
+version: 0.1.2
 homepage: https://github.com/akkuashkar/chat_kit_pro
 repository: https://github.com/akkuashkar/chat_kit_pro
 topics:
@@ -9,14 +9,12 @@ topics:
   - messaging
   - whatsapp
 screenshots:
+  - description: Premium chat UI, light theme
+    path: screenshots/promo-1.png
+  - description: Dark mode chat list
+    path: screenshots/promo-2.png
   - description: Chat list, light theme
-    path: screenshots/chat-list-light-v2.png
-  - description: Chat screen, light theme
-    path: screenshots/chat-screen-light-v2.png
-  - description: Chat list, dark theme
-    path: screenshots/chat-list-dark-v2.png
-  - description: Chat screen, dark theme
-    path: screenshots/chat-screen-dark-v2.png
+    path: screenshots/promo-3.png
 
 environment:
   sdk: ">=3.0.0 <4.0.0"

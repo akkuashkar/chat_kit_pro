@@ -6,9 +6,9 @@ dependencies.
 
 ## Screenshots
 
-| Chat list (light) | Chat screen (light) | Chat list (dark) | Chat screen (dark) |
-| --- | --- | --- | --- |
-| ![Chat list light](screenshots/chat-list-light-v2.png) | ![Chat screen light](screenshots/chat-screen-light-v2.png) | ![Chat list dark](screenshots/chat-list-dark-v2.png) | ![Chat screen dark](screenshots/chat-screen-dark-v2.png) |
+| Premium chat UI | Dark mode | Chat list |
+| --- | --- | --- |
+| ![Premium chat UI](https://raw.githubusercontent.com/akkuashkar/chat_kit_pro/main/screenshots/promo-1.png) | ![Dark mode](https://raw.githubusercontent.com/akkuashkar/chat_kit_pro/main/screenshots/promo-2.png) | ![Chat list](https://raw.githubusercontent.com/akkuashkar/chat_kit_pro/main/screenshots/promo-3.png) |
 
 ## Features
 
@@ -25,7 +25,7 @@ dependencies.
 
 ```yaml
 dependencies:
-  chat_kit_pro: ^0.1.0
+  chat_kit_pro: ^0.1.2
 ```
 
 ## Usage

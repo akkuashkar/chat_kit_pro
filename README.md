@@ -4,6 +4,12 @@ Premium Flutter chat UI kit — WhatsApp / Telegram style chat list and chat
 screen, dark & light themes, and full RTL (Arabic) support. No extra
 dependencies.
 
+## Screenshots
+
+| Chat list (light) | Chat screen (light) | Chat list (dark) | Chat screen (dark) |
+| --- | --- | --- | --- |
+| ![Chat list light](screenshots/chat-list-light.png) | ![Chat screen light](screenshots/chat-screen-light.png) | ![Chat list dark](screenshots/chat-list-dark.png) | ![Chat screen dark](screenshots/chat-screen-dark.png) |
+
 ## Features
 
 - Chat list screen with search, unread badges, online dot, typing state

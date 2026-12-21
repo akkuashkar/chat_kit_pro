@@ -10,13 +10,13 @@ topics:
   - whatsapp
 screenshots:
   - description: Chat list, light theme
-    path: screenshots/chat-list-light.png
+    path: screenshots/chat-list-light-v2.png
   - description: Chat screen, light theme
-    path: screenshots/chat-screen-light.png
+    path: screenshots/chat-screen-light-v2.png
   - description: Chat list, dark theme
-    path: screenshots/chat-list-dark.png
+    path: screenshots/chat-list-dark-v2.png
   - description: Chat screen, dark theme
-    path: screenshots/chat-screen-dark.png
+    path: screenshots/chat-screen-dark-v2.png
 
 environment:
   sdk: ">=3.0.0 <4.0.0"

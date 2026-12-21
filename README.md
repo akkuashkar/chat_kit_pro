@@ -8,7 +8,7 @@ dependencies.
 
 | Chat list (light) | Chat screen (light) | Chat list (dark) | Chat screen (dark) |
 | --- | --- | --- | --- |
-| ![Chat list light](screenshots/chat-list-light.png) | ![Chat screen light](screenshots/chat-screen-light.png) | ![Chat list dark](screenshots/chat-list-dark.png) | ![Chat screen dark](screenshots/chat-screen-dark.png) |
+| ![Chat list light](screenshots/chat-list-light-v2.png) | ![Chat screen light](screenshots/chat-screen-light-v2.png) | ![Chat list dark](screenshots/chat-list-dark-v2.png) | ![Chat screen dark](screenshots/chat-screen-dark-v2.png) |
 
 ## Features
 
